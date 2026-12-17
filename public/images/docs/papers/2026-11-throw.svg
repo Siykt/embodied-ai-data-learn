@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 298" width="1000" height="298" role="img"><title>一次抛掷，三个分母问题</title><desc>本站复核示例。定义一次尝试最多释放一次，命中以有效释放为前提。</desc><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="298" rx="18" fill="#f1f6fa"/>
+<rect x="32" y="28" width="6" height="63" rx="3" fill="#087e80"/>
+<text x="58" y="52" fill="#10314c" font-size="26" font-weight="720" text-anchor="start">一次抛掷，三个分母问题</text>
+<text x="58" y="86" fill="#45647c" font-size="18" font-weight="500" text-anchor="start">本站复核示例。定义一次尝试最多释放一次，命中以有效释放为前提。</text>
+<rect x="32" y="117" width="292" height="148" rx="12" fill="#ffffff"/>
+<text x="50" y="151" fill="#10736f" font-size="17" font-weight="670" text-anchor="start">01   开始尝试 A</text>
+<text x="50" y="198" fill="#112f49" font-size="23" font-weight="700" text-anchor="start">完整成功率  H / A</text>
+<text x="50" y="236" fill="#45647c" font-size="17" font-weight="500" text-anchor="start">中止与未抓到也计入 A</text>
+<text x="330" y="200" fill="#10736f" font-size="22" font-weight="700" text-anchor="start">→</text>
+<rect x="354" y="117" width="292" height="148" rx="12" fill="#ffffff"/>
+<text x="372" y="151" fill="#10736f" font-size="17" font-weight="670" text-anchor="start">02   有效释放 R</text>
+<text x="372" y="198" fill="#112f49" font-size="23" font-weight="700" text-anchor="start">释放率  R / A</text>
+<text x="372" y="236" fill="#45647c" font-size="17" font-weight="500" text-anchor="start">未释放与落点偏差分开</text>
+<text x="652" y="200" fill="#10736f" font-size="22" font-weight="700" text-anchor="start">→</text>
+<rect x="676" y="117" width="292" height="148" rx="12" fill="#ffffff"/>
+<text x="694" y="151" fill="#10736f" font-size="17" font-weight="670" text-anchor="start">03   命中目标 H</text>
+<text x="694" y="198" fill="#112f49" font-size="23" font-weight="700" text-anchor="start">释放后命中率  H / R</text>
+<text x="694" y="236" fill="#45647c" font-size="17" font-weight="500" text-anchor="start">没有释放时此项无定义</text>
+</g></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 342" width="1000" height="342" role="img"><title>视觉触觉线索与任务成功率</title><desc>同一研究共 720 次真机试验。各组成功率来自论文摘要，试验总数并非每组的分母。</desc><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="342" rx="18" fill="#f1f6fa"/>
+<rect x="32" y="28" width="6" height="63" rx="3" fill="#087e80"/>
+<text x="58" y="52" fill="#10314c" font-size="26" font-weight="720" text-anchor="start">视觉触觉线索与任务成功率</text>
+<text x="58" y="86" fill="#45647c" font-size="18" font-weight="500" text-anchor="start">同一研究共 720 次真机试验。各组成功率来自论文摘要，试验总数并非每组的分母。</text>
+<text x="35" y="146" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">无触觉对照</text>
+<rect x="252" y="121" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="121" width="343" height="32" rx="8" fill="#147a7f"/>
+<text x="880" y="146" fill="#143752" font-size="20" font-weight="680" text-anchor="start">57.8 %</text>
+<text x="35" y="206" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">标记点运动</text>
+<rect x="252" y="181" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="181" width="442" height="32" rx="8" fill="#386099"/>
+<text x="880" y="206" fill="#143752" font-size="20" font-weight="680" text-anchor="start">74.4 %</text>
+<text x="35" y="266" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">加入触觉</text>
+<rect x="252" y="241" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="241" width="469" height="32" rx="8" fill="#147a7f"/>
+<text x="880" y="266" fill="#143752" font-size="20" font-weight="680" text-anchor="start">78.9 %</text>
+</g></svg>

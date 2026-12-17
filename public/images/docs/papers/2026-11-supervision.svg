@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 298" width="1000" height="298" role="img"><title>同一段操作可以监督哪些学习任务</title><desc>以拿杯子为例。三个问题需要不同的标注与时间关系，图中为本站举例。</desc><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="298" rx="18" fill="#f1f6fa"/>
+<rect x="32" y="28" width="6" height="63" rx="3" fill="#087e80"/>
+<text x="58" y="52" fill="#10314c" font-size="26" font-weight="720" text-anchor="start">同一段操作可以监督哪些学习任务</text>
+<text x="58" y="86" fill="#45647c" font-size="18" font-weight="500" text-anchor="start">以拿杯子为例。三个问题需要不同的标注与时间关系，图中为本站举例。</text>
+<rect x="32" y="117" width="292" height="148" rx="12" fill="#ffffff"/>
+<text x="50" y="151" fill="#10736f" font-size="17" font-weight="670" text-anchor="start">01   手在做什么</text>
+<text x="50" y="198" fill="#112f49" font-size="23" font-weight="700" text-anchor="start">手部轨迹与指令</text>
+<text x="50" y="236" fill="#45647c" font-size="17" font-weight="500" text-anchor="start">手指何时接近杯柄</text>
+<text x="330" y="200" fill="#10736f" font-size="22" font-weight="700" text-anchor="start">→</text>
+<rect x="354" y="117" width="292" height="148" rx="12" fill="#ffffff"/>
+<text x="372" y="151" fill="#10736f" font-size="17" font-weight="670" text-anchor="start">02   身体如何配合</text>
+<text x="372" y="198" fill="#112f49" font-size="23" font-weight="700" text-anchor="start">躯干和四肢的运动</text>
+<text x="372" y="236" fill="#45647c" font-size="17" font-weight="500" text-anchor="start">伸手时身体如何平衡</text>
+<text x="652" y="200" fill="#10736f" font-size="22" font-weight="700" text-anchor="start">→</text>
+<rect x="676" y="117" width="292" height="148" rx="12" fill="#ffffff"/>
+<text x="694" y="151" fill="#10736f" font-size="17" font-weight="670" text-anchor="start">03   目标何时出现</text>
+<text x="694" y="198" fill="#112f49" font-size="23" font-weight="700" text-anchor="start">视线与用力时序</text>
+<text x="694" y="236" fill="#45647c" font-size="17" font-weight="500" text-anchor="start">标明实测、推断或缺失</text>
+</g></svg>
