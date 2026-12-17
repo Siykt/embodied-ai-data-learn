@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 298" width="1000" height="298" role="img"><title>论文阅读图解  /  跨本体迁移</title><desc>arXiv 2610.18774   ·   GreenWAM: A World Foundation Model for Robotics</desc><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="298" rx="18" fill="#f1f6fa"/>
+<rect x="32" y="28" width="6" height="63" rx="3" fill="#087e80"/>
+<text x="58" y="52" fill="#10314c" font-size="26" font-weight="720" text-anchor="start">论文阅读图解  /  跨本体迁移</text>
+<text x="58" y="86" fill="#45647c" font-size="18" font-weight="500" text-anchor="start">arXiv 2610.18774   ·   GreenWAM: A World Foundation Model for Robotics</text>
+<rect x="32" y="117" width="292" height="148" rx="12" fill="#ffffff"/>
+<text x="50" y="151" fill="#10736f" font-size="17" font-weight="670" text-anchor="start">01   研究材料</text>
+<text x="50" y="198" fill="#112f49" font-size="23" font-weight="700" text-anchor="start">多种机器人结构</text>
+<text x="50" y="236" fill="#45647c" font-size="17" font-weight="500" text-anchor="start">核对样本和来源</text>
+<text x="330" y="200" fill="#10736f" font-size="22" font-weight="700" text-anchor="start">→</text>
+<rect x="354" y="117" width="292" height="148" rx="12" fill="#ffffff"/>
+<text x="372" y="151" fill="#10736f" font-size="17" font-weight="670" text-anchor="start">02   分析环节</text>
+<text x="372" y="198" fill="#112f49" font-size="23" font-weight="700" text-anchor="start">共享身体表示</text>
+<text x="372" y="236" fill="#45647c" font-size="17" font-weight="500" text-anchor="start">标明使用条件</text>
+<text x="652" y="200" fill="#10736f" font-size="22" font-weight="700" text-anchor="start">→</text>
+<rect x="676" y="117" width="292" height="148" rx="12" fill="#ffffff"/>
+<text x="694" y="151" fill="#10736f" font-size="17" font-weight="670" text-anchor="start">03   复核重点</text>
+<text x="694" y="198" fill="#112f49" font-size="23" font-weight="700" text-anchor="start">新结构可执行性</text>
+<text x="694" y="236" fill="#45647c" font-size="17" font-weight="500" text-anchor="start">追溯判断依据</text>
+</g></svg>
