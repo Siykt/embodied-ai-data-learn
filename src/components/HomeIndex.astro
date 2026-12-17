@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 
 const pages = (await getCollection('docs'))
-	.filter((page) => page.id !== 'index')
+	.filter((page) => page.id !== 'index' && !page.id.startsWith('papers/'))
 	.sort((a, b) => a.id.localeCompare(b.id));
 
 const categories = [

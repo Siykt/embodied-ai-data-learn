@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 298" width="1000" height="298" role="img"><title>跨领域文献  /  证据适用范围</title><desc>阅读提示   ·   从已有记录到机器人应用，需要补充哪些独立证据？</desc><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="298" rx="18" fill="#f1f6fa"/>
+<rect x="32" y="28" width="6" height="63" rx="3" fill="#087e80"/>
+<text x="58" y="52" fill="#10314c" font-size="26" font-weight="720" text-anchor="start">跨领域文献  /  证据适用范围</text>
+<text x="58" y="86" fill="#45647c" font-size="18" font-weight="500" text-anchor="start">阅读提示   ·   从已有记录到机器人应用，需要补充哪些独立证据？</text>
+<rect x="32" y="117" width="292" height="148" rx="12" fill="#ffffff"/>
+<text x="50" y="151" fill="#10736f" font-size="17" font-weight="670" text-anchor="start">01   原研究</text>
+<text x="50" y="198" fill="#112f49" font-size="23" font-weight="700" text-anchor="start">研究对象与输入</text>
+<text x="50" y="236" fill="#45647c" font-size="17" font-weight="500" text-anchor="start">保留原任务和数据分布</text>
+<text x="330" y="200" fill="#10736f" font-size="22" font-weight="700" text-anchor="start">→</text>
+<rect x="354" y="117" width="292" height="148" rx="12" fill="#ffffff"/>
+<text x="372" y="151" fill="#10736f" font-size="17" font-weight="670" text-anchor="start">02   迁移假设</text>
+<text x="372" y="198" fill="#112f49" font-size="23" font-weight="700" text-anchor="start">可复用的测量方法</text>
+<text x="372" y="236" fill="#45647c" font-size="17" font-weight="500" text-anchor="start">说明设备与环境的变化</text>
+<text x="652" y="200" fill="#10736f" font-size="22" font-weight="700" text-anchor="start">→</text>
+<rect x="676" y="117" width="292" height="148" rx="12" fill="#ffffff"/>
+<text x="694" y="151" fill="#10736f" font-size="17" font-weight="670" text-anchor="start">03   新验证</text>
+<text x="694" y="198" fill="#112f49" font-size="23" font-weight="700" text-anchor="start">机器人实测结果</text>
+<text x="694" y="236" fill="#45647c" font-size="17" font-weight="500" text-anchor="start">单独验证动作与物理后果</text>
+</g></svg>
