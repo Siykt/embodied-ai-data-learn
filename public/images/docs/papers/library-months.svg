@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 462" width="1000" height="462" role="img"><title>2026 年  /  本地采集覆盖</title><desc>按发表日期去重。8 月和 12 月只覆盖部分日期，篇数受采集范围影响。</desc><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="462" rx="18" fill="#f1f6fa"/>
+<rect x="32" y="28" width="6" height="63" rx="3" fill="#087e80"/>
+<text x="58" y="52" fill="#10314c" font-size="26" font-weight="720" text-anchor="start">2026 年  /  本地采集覆盖</text>
+<text x="58" y="86" fill="#45647c" font-size="18" font-weight="500" text-anchor="start">按发表日期去重。8 月和 12 月只覆盖部分日期，篇数受采集范围影响。</text>
+<text x="35" y="146" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">8 月</text>
+<rect x="252" y="121" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="121" width="52" height="32" rx="8" fill="#147a7f"/>
+<text x="880" y="146" fill="#143752" font-size="20" font-weight="680" text-anchor="start">28 篇</text>
+<text x="35" y="206" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">9 月</text>
+<rect x="252" y="181" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="181" width="595" height="32" rx="8" fill="#386099"/>
+<text x="880" y="206" fill="#143752" font-size="20" font-weight="680" text-anchor="start">320 篇</text>
+<text x="35" y="266" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">10 月</text>
+<rect x="252" y="241" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="241" width="451" height="32" rx="8" fill="#147a7f"/>
+<text x="880" y="266" fill="#143752" font-size="20" font-weight="680" text-anchor="start">243 篇</text>
+<text x="35" y="326" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">11 月</text>
+<rect x="252" y="301" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="301" width="345" height="32" rx="8" fill="#386099"/>
+<text x="880" y="326" fill="#143752" font-size="20" font-weight="680" text-anchor="start">186 篇</text>
+<text x="35" y="386" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">12 月</text>
+<rect x="252" y="361" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="361" width="282" height="32" rx="8" fill="#147a7f"/>
+<text x="880" y="386" fill="#143752" font-size="20" font-weight="680" text-anchor="start">152 篇</text>
+</g></svg>

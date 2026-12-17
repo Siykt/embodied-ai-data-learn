@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 462" width="1000" height="462" role="img"><title>11 月  /  论文发表时间分布</title><desc>按 UTC 发表日分段。空白表示当前样本没有记录，采集窗口可能只覆盖部分日期。</desc><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1000" height="462" rx="18" fill="#f1f6fa"/>
+<rect x="32" y="28" width="6" height="63" rx="3" fill="#087e80"/>
+<text x="58" y="52" fill="#10314c" font-size="26" font-weight="720" text-anchor="start">11 月  /  论文发表时间分布</text>
+<text x="58" y="86" fill="#45647c" font-size="18" font-weight="500" text-anchor="start">按 UTC 发表日分段。空白表示当前样本没有记录，采集窗口可能只覆盖部分日期。</text>
+<text x="35" y="146" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">1–7 日</text>
+<rect x="252" y="121" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="121" width="595" height="32" rx="8" fill="#147a7f"/>
+<text x="880" y="146" fill="#143752" font-size="20" font-weight="680" text-anchor="start">63 篇</text>
+<text x="35" y="206" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">8–14 日</text>
+<rect x="252" y="181" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="181" width="368" height="32" rx="8" fill="#386099"/>
+<text x="880" y="206" fill="#143752" font-size="20" font-weight="680" text-anchor="start">39 篇</text>
+<text x="35" y="266" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">15–21 日</text>
+<rect x="252" y="241" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="241" width="472" height="32" rx="8" fill="#147a7f"/>
+<text x="880" y="266" fill="#143752" font-size="20" font-weight="680" text-anchor="start">50 篇</text>
+<text x="35" y="326" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">22–28 日</text>
+<rect x="252" y="301" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="301" width="321" height="32" rx="8" fill="#386099"/>
+<text x="880" y="326" fill="#143752" font-size="20" font-weight="680" text-anchor="start">34 篇</text>
+<text x="35" y="386" fill="#0f2941" font-size="19" font-weight="500" text-anchor="start">29–30 日</text>
+<rect x="252" y="361" width="595" height="32" rx="8" fill="#dce7ef"/>
+<rect x="252" y="361" width="0" height="32" rx="8" fill="#147a7f"/>
+<text x="880" y="386" fill="#143752" font-size="20" font-weight="680" text-anchor="start">0 篇</text>
+</g></svg>
